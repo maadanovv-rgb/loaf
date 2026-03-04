@@ -1,10 +1,10 @@
 import Link from "next/link";
 
 const items = [
-  { name: "Cappuccino", price: "190 som" },
-  { name: "Flat White", price: "210 som" },
-  { name: "Banana Loaf", price: "180 som" },
-  { name: "Cheesecake", price: "220 som" },
+  { name: "Cappuccino", price: "190 сом" },
+  { name: "Flat White", price: "210 сом" },
+  { name: "Banana Loaf", price: "180 сом" },
+  { name: "Cheesecake", price: "220 сом" },
 ];
 
 function Row({ name, price }: { name: string; price: string }) {
